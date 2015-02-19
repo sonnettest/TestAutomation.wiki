@@ -1,1 +1,1 @@
-Welcome to the Automation-Framework wiki!
+It enables business users to design test scripts using stories.  These stories in turn runs the scripts designed using selenium webdriver.   We can reuse selenium webdriver test scripts for descriptive approach as well as BDD.
