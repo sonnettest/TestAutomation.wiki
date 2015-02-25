@@ -11,7 +11,6 @@ Example
 
 `findElement(By.name("USERNAME")).sendKeys("guest");`
 
-***
 ### findElements(By locator)
 Used to build collection of elements based on the locator parameterized.    It will used where elements will have same attribute details and select based on the location within the collection / certain criteria.  The below example explains selecting a color in the combobox / dropdown.  Name of the color is read from test data file (maintained in a datasource object - 'productData')
 
@@ -49,6 +48,79 @@ It is equivalent to pressing {ENTER} to submit the page.
 Wait for current element to be visible before performing any action like click(), sendKeys();
 
 ### waitForElements()
-Wait for elementa to be visible.
+Wait for element to be visible.
+
+### waitForElementRefresh()
+Wait for element to refresh post ajax call
+
+### waitForElementToDisplay()
+Wait for element to visible on the browser
+
+### click()
+Click on the element identified - like checkbox, button, text box etc
+
+### clear()
+Clear the value in the element identified.
+
+### deselectByVisibleText(String visibleText)
+Remove selection of text in the dropdown / combo box
+
+### selectByVisibleText(String visibleText)
+To Select all options that display text matching the given argument. It will not look for any index or value, it will try to match the VisibleText (which will display in dropdown)
+
+### selectByValue(String selectValue)
+Select the options that have a value matching with the given argument by the user
+
+Example:
+`<select name="Mobiles"><option selectd> Please select</option>`
+
+`<option value="iphone">iPhone</option>`
+
+`<option value="nokia">Nokia</option>`
+
+`<option value="samsung">Samsung</option>`
+
+`<option value="htc">HTC</option>`
+
+`<option value="blackberry">BlackBerry</option>`
+
+`</select>`
+
+### deselectByValue(String selectValue)
+Remove selected value in the drop down
+
+### selectByIndex(int selectIndex)
+To Select the option based on the index given by the user. There is an attribute called "values" which will have the index values.
+
+### selectByOption(String selectValue)
+It is an alternative option to method _'selectByVisibleText(String visibleText)'_
+
+### isEmpty()
+Returns TRUE if the selected element is empty.  Else it returns FALSE
+
+### isSelected() 
+Returns TRUE if the selected element is checked [applicable only for checkbox].  Else it returns FALSE
+
+### isDisplayed()
+Returns TRUE if the element is visible on the browser.   Else it returns FALSE.
+
+### isEnabled()
+Returns TRUE if the element is editable.  Else it returns FALSE.
+
+### getAttribute(Attributes attribute_type)
+Return value in the specified attribute of the selected element (selected using findElement() method).
+
+### selectWebElement(Attributes attribute_type, String expectedValue)
+It is alternative to methods like selectByValue() and selectByVisibleText().   It should be called following findElements() method to select a value / element within the collection.
+
+### selectWebElement(int elementIndex)
+It is alternative to methods like selectByIndex().  It should be called following findElements() method to select a value / element within the collection using index.
+
+### verify(AssertType assert_type, String... expectedValue)
+Used to assert / verify a selected / identified web element.  Expected Value can have expected value and message to be displayed in case verification is successful.
+
+In case assertion fails, expected and actual values will be written to test result.
+
+
 
 
