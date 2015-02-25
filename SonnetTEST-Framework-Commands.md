@@ -117,10 +117,8 @@ It is alternative to methods like selectByValue() and selectByVisibleText().   I
 It is alternative to methods like selectByIndex().  It should be called following findElements() method to select a value / element within the collection using index.
 
 ### verify(AssertType assert_type, String... expectedValue)
-Used to assert / verify a selected / identified web element.  Expected Value can have expected value and message to be displayed in case verification is successful.
+Used to assert / verify a selected / identified web element.  Expected Value can have two values (as separate parameter) to verify against value in the element and message to be displayed in case verification is successful.
 
 In case assertion fails, expected and actual values will be written to test result.
-
-
 
 
