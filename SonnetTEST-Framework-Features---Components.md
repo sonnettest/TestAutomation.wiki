@@ -3,9 +3,6 @@ It is a key value pair built using java properties. It should be placed in eclip
 
 Project workspace will be considered as default path.  Eclipse is used for developing test scripts.
 
-### Suggested to Approach
-It is suggested to have automation test scripts in a separate class, where methods and test data covers different test conditions.  User can have test data in different files and use across methods.   User creates a separate class called driver script which invokes test scripts.   Driver scripts will have TestNG or JUnit annotations.
-
 ### TestNG Unit Testing Framework
 It will be used in the driver scripts. Driver script should extend "SonnetTestNGBase" to take advantage of TestNG features. User is allowed to override methods in SonnetTestNGBase. Pl discuss with testing competency team before implementing the same.
 
