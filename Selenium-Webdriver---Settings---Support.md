@@ -6,3 +6,7 @@ Goto Internet Options, security tab Change security settings to "Enable Protecte
 
 ### Browser support for CSS Selector - nth Child
 Chrome - Any | Safari - 3.2+ | Firefox - Any | Opera - 9.5+ | IE - 9+ | Android - Any | iOS - Any
+
+### Design Consideration
+* While finding web elements, preference should be given to locator - id, name, cssselector, xpath, other types and javascript.
+* Xpath should be avoided for better cross-browser support.
