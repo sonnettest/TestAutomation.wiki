@@ -35,6 +35,28 @@ Return current URL
 
 ### getPageSource()
 Return current page source
+
+### switchToWindow(int index)
+Switch to window based on the location passed as parameter
+	
+### switchToFrame(String nameOrId) {
+Switch to Framework based on name or id given to the frame
+	
+### switchToFrame(WebElement frameElement)
+Select a frame using its previously located web element
+
+### switchToFrame(int index)
+Select a frame based index (zero-based).
+
+### jsSwitchToFrame(int Index)
+Select a frame based index (zero-based) using Java script.
+
+### switchToParentFrame()
+Set focused to parent frame
+	
+### switchToDefault(){
+Selects either the first frame or the main page that contains iframes.
+ 
 ***
 The following methods are called following findElement(), findElements().  The method gets invoked once an element is available to perform following action.
 
@@ -121,4 +143,6 @@ Used to assert / verify a selected / identified web element.  Expected Value can
 
 In case assertion fails, expected and actual values will be written to test result.
 
+### moveToElement()
+Move to the element currently identified
 
