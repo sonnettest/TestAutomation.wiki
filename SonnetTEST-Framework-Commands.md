@@ -54,9 +54,27 @@ Select a frame based index (zero-based) using Java script.
 ### switchToParentFrame()
 Set focused to parent frame
 	
-### switchToDefault(){
+### switchToDefault()
 Selects either the first frame or the main page that contains iframes.
- 
+
+### alertAccept()
+Accept button is clicked on Alert window, if present
+
+### alertDismiss()
+Dismiss button is clicked on Alert window, if present
+
+### alertGetText()
+Returns text present on Alert window, if present
+
+### isAlertPresent()
+Check whether Alert window is present on the browser
+
+### keyBoard()
+Perform keyboard operation
+
+### alertSendKeys(String inputValue)
+Enter value on the Alert window, if present
+
 ***
 The following methods are called following findElement(), findElements().  The method gets invoked once an element is available to perform following action.
 
@@ -145,4 +163,3 @@ In case assertion fails, expected and actual values will be written to test resu
 
 ### moveToElement()
 Move to the element currently identified
-
