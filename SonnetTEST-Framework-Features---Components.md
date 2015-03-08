@@ -12,6 +12,11 @@ It will be used in the driver scripts. Driver script should extend "SonnetTestNG
 
 `     public void OrderBookingGuestUserCC() throws Exception {`
 
+It is customized to support different format like PDF, DOC.
+
+### JUnit Unit Testing Frameworks
+It can be used.   But reporting format is NOT customized, which is WIP.
+
 ### Design test scripts / page objects
 The class should extend **SonnetElement ** to find all functions / methods required to write scripts.
 
@@ -43,3 +48,12 @@ User is allowed to use the following global variables while scripting on need ba
 * _DateFormat - Used to display date in a specified format in test report. User needs to configure against key "**date_format**". Default date format is **yyyy.MM.dd H:mm**.
 * _OutputFolder - Where the test report, error snapshot to be stored. User needs to configure against key "**output**" Default location is _project work space_.
 * _Capabilities - used for add / override browser settings.
+
+### Error Log
+Maintained separately to enable user to simulate error.  It also captures previously successful steps before logging complete error stack trace.
+
+It is also being enhanced to capture other log types supported by Selenium WebDriver.
+
+### Keyboard events
+Supports keyboard keys to perform certain actions on need basis.
+
