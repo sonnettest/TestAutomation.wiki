@@ -39,6 +39,9 @@ While consuming or parameter to the script, test data should be filter to a part
 ### Test Report
 At the end of test run, test report will be generated with PDF, DOC, XLXS format.   User needs to configure against **format**. Default format is **PDF**.
 
+### Error Snapshot
+Automatically captures screen snapshot in case of error and stores it in configured folder.   Error file name is also referred in Test Report mapping to the test case.
+
 ### Usage of Global Variables
 User is allowed to use the following global variables while scripting on need basis.  It is not suggested to override and unless it is required and sure of the requirement.
 
@@ -56,4 +59,3 @@ It is also being enhanced to capture other log types supported by Selenium WebDr
 
 ### Keyboard events
 Supports keyboard keys to perform certain actions on need basis.
-
