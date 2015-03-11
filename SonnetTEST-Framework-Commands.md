@@ -1,5 +1,7 @@
 The following methods are built to handle page synchronization along with required functionalities.  Framework waits for certain time (as in configuration - element_wait) to find an element before it throws time out exception.    Similarly Framework ensures that element is visible before performing an action.
 
+In case of ajax call where object get refreshed, user can set optional parameters [setting to 'true'] to wait for following element to be available.
+
 ### findElement(By locator)
 Used to identify a webelement based on the locator parameterized and allow to perform action by invoking click(), sendKey() method.
 
@@ -78,8 +80,10 @@ Enter value on the Alert window, if present
 ***
 The following methods are called following findElement(), findElements().  The method gets invoked once an element is available to perform following action.
 
-### sendKeys(String inputValue)
+### sendKeys(String inputValue, Boolan waitRefresh)
 Enter data 'inputValue' into editable text box.
+
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
 
 ### submit()
 It is equivalent to pressing {ENTER} to submit the page.
@@ -96,21 +100,30 @@ Wait for element to refresh post ajax call
 ### waitForElementToDisplay()
 Wait for element to visible on the browser
 
-### click()
+### click(Boolean waitType)
 Click on the element identified - like checkbox, button, text box etc
+
+User can set two parameters, which are optional.   First parameter is to wait for object refresh (setting to 'true' to wait for completing ajax call).
+
+Second parameter is to wait for page refresh (setting to 'true')
 
 ### clear()
 Clear the value in the element identified.
 
-### deselectByVisibleText(String visibleText)
+### deselectByVisibleText(String visibleText, Boolean waitRefresh)
 Remove selection of text in the dropdown / combo box
 
-### selectByVisibleText(String visibleText)
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
+
+### selectByVisibleText(String visibleText, Boolean waitRefresh)
 To Select all options that display text matching the given argument. It will not look for any index or value, it will try to match the VisibleText (which will display in dropdown)
 
-### selectByValue(String selectValue)
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
+
+### selectByValue(String selectValue, Boolean waitRefresh)
 Select the options that have a value matching with the given argument by the user
 
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
 Example:
 `<select name="Mobiles"><option selectd> Please select</option>`
 
@@ -126,14 +139,20 @@ Example:
 
 `</select>`
 
-### deselectByValue(String selectValue)
+### deselectByValue(String selectValue, Boolean waitRefresh)
 Remove selected value in the drop down
 
-### selectByIndex(int selectIndex)
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
+
+### selectByIndex(int selectIndex, Boolean waitRefresh)
 To Select the option based on the index given by the user. There is an attribute called "values" which will have the index values.
 
-### selectByOption(String selectValue)
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
+
+### selectByOption(String selectValue, Boolean waitRefresh)
 It is an alternative option to method _'selectByVisibleText(String visibleText)'_
+
+Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
 
 ### isEmpty()
 Returns TRUE if the selected element is empty.  Else it returns FALSE
