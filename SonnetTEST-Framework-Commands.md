@@ -124,6 +124,7 @@ Second parameter is optional.  In case of Ajax call, user can set to true to wai
 Select the options that have a value matching with the given argument by the user
 
 Second parameter is optional.  In case of Ajax call, user can set to true to wait for element refresh.
+
 Example:
 `<select name="Mobiles"><option selectd> Please select</option>`
 
